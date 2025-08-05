@@ -150,3 +150,11 @@ coursera-auto-skipper/
 - **Tác giả:** `thanh duyvp`
 - **GitHub:** [@thanhduykx](https://github.com/thanhduykx)
 - **Giấy phép:** Được phát hành dưới giấy phép nguồn mở [MIT License](LICENSE).
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
