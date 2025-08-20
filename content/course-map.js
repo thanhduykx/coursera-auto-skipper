@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Course Map: sidebar navigation & course structure harvester
  * Dev by thanh duyvp

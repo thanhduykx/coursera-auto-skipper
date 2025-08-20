@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Submission is opt-in. Only Coursera receipts/counters confirm a review.
 (() => {
   const ROOT = globalThis.Skipper;

@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Auto Skip Video (In-page 16x speed booster & seek end)
  * Dev by thanh duyvp

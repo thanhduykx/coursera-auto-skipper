@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');

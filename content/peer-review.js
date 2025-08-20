@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Peer Review assistance inspired by Coursera Auto Grade (see third-party/).
 // Manual preview or saved automatic policy; submission is separately opt-in.
 (() => {
