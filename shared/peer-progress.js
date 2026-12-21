@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Coursera Peer Review Progress & Scoping
  * Dev by thanh duyvp

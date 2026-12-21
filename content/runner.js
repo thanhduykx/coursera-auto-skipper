@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Automation Runner: orchestrates reading, video, peer review, and discussion
  * Dev by thanh duyvp

@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * First-party Coursera Peer Submission Link Lookup
  * Dev by thanh duyvp

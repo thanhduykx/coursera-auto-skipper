@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const vm = require('node:vm');

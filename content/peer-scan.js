@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Discover review links independently of the learner's own submission status.
 (() => {
   const ROOT = globalThis.Skipper;

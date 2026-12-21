@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Background Service Worker
  * Coursera Auto Skipper - Dev by thanh duyvp

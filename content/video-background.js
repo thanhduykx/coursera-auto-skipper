@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Parent-tab controller. The background worker owns and closes its media tab.
 (() => {
   const ROOT = globalThis.Skipper;

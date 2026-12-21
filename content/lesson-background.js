@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // One API batch for Reading/Video. No navigation, playback, or extra tab.
 (() => {
   const ROOT = globalThis.Skipper;

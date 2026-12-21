@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Practice assignments expose a review list; their detail page hides the quota.
 (() => {
   const ROOT = globalThis.Skipper;

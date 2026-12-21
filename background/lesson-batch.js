@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 /**
  * Coursera Lesson Batch Processor (Video & Reading API Automation)
  * Dev by thanh duyvp
